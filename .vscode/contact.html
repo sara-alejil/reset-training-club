@@ -32,63 +32,62 @@
 
                 <div class="contact-layout">
 
-                    <!-- novalidate: نوقف تحقق المتصفح ليعرض JavaScript رسائلنا نحن -->
+
                     <form id="contact-form" novalidate>
                         <h2>Equipment inquiry</h2>
 
-                        <!-- كل حقل له label مرتبط بـ for = id الحقل (Accessibility) -->
-                        <label for="full-name">Full name</label>
-                        <input type="text" id="full-name" name="full-name" placeholder="e.g., Alex Carter">
-                        <p class="error" id="name-error"></p>
+                        < <label for="full-name">Full name</label>
+                            <input type="text" id="full-name" name="full-name" placeholder="e.g., Alex Carter">
+                            <p class="error" id="name-error"></p>
 
-                        <label for="email">Email address</label>
-                        <input type="email" id="email" name="email" placeholder="e.g., alex@example.com">
-                        <p class="error" id="email-error"></p>
+                            <label for="email">Email address</label>
+                            <input type="email" id="email" name="email" placeholder="e.g., alex@example.com">
+                            <p class="error" id="email-error"></p>
 
-                        <!-- قائمة اختيار select -->
-                        <label for="category">Equipment category</label>
-                        <select id="category" name="category">
-                            <option value="">Select a category</option>
-                            <option value="cardio">Cardio</option>
-                            <option value="weights">Free Weights</option>
-                            <option value="strength">Strength</option>
-                            <option value="accessories">Accessories</option>
-                        </select>
-                        <p class="error" id="category-error"></p>
 
-                        <!-- أزرار راديو: نفس name تعني اختيارًا واحدًا فقط -->
-                        <p><strong>I am a:</strong></p>
-                        <div class="checkbox-row">
-                            <input type="radio" id="type-home" name="buyer-type" value="home" checked>
-                            <label for="type-home">Home gym buyer</label>
-                        </div>
-                        <div class="checkbox-row">
-                            <input type="radio" id="type-owner" name="buyer-type" value="owner">
-                            <label for="type-owner">Gym owner</label>
-                        </div>
-                        <div class="checkbox-row">
-                            <input type="radio" id="type-trainer" name="buyer-type" value="trainer">
-                            <label for="type-trainer">Personal trainer</label>
-                        </div>
+                            <label for="category">Equipment category</label>
+                            <select id="category" name="category">
+                                <option value="">Select a category</option>
+                                <option value="cardio">Cardio</option>
+                                <option value="weights">Free Weights</option>
+                                <option value="strength">Strength</option>
+                                <option value="accessories">Accessories</option>
+                            </select>
+                            <p class="error" id="category-error"></p>
 
-                        <!-- مربع اختيار -->
-                        <div class="checkbox-row">
-                            <input type="checkbox" id="full-setup" name="full-setup">
-                            <label for="full-setup">I want a quote for a full gym setup</label>
-                        </div>
 
-                        <label for="message">Message / space notes</label>
-                        <textarea id="message" name="message"
-                            placeholder="Tell us about your space, dimensions, or equipment requirements..."></textarea>
-                        <p class="error" id="message-error"></p>
+                            <p><strong>I am a:</strong></p>
+                            <div class="checkbox-row">
+                                <input type="radio" id="type-home" name="buyer-type" value="home" checked>
+                                <label for="type-home">Home gym buyer</label>
+                            </div>
+                            <div class="checkbox-row">
+                                <input type="radio" id="type-owner" name="buyer-type" value="owner">
+                                <label for="type-owner">Gym owner</label>
+                            </div>
+                            <div class="checkbox-row">
+                                <input type="radio" id="type-trainer" name="buyer-type" value="trainer">
+                                <label for="type-trainer">Personal trainer</label>
+                            </div>
 
-                        <button type="submit" class="btn btn-accent">Send inquiry</button>
 
-                        <!-- رسالة التأكيد: مخفية بالـ CSS حتى يظهرها JavaScript -->
-                        <p id="form-message"></p>
+                            <div class="checkbox-row">
+                                <input type="checkbox" id="full-setup" name="full-setup">
+                                <label for="full-setup">I want a quote for a full gym setup</label>
+                            </div>
+
+                            <label for="message">Message / space notes</label>
+                            <textarea id="message" name="message"
+                                placeholder="Tell us about your space, dimensions, or equipment requirements..."></textarea>
+                            <p class="error" id="message-error"></p>
+
+                            <button type="submit" class="btn btn-accent">Send inquiry</button>
+
+
+                            <p id="form-message"></p>
                     </form>
 
-                    <!-- معلومات المتجر -->
+
                     <div>
                         <img src="images/full.jpeg" alt="RESET showroom with power racks, benches and a treadmill">
                         <h2>RESET showroom and headquarters</h2>

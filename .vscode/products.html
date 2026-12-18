@@ -30,7 +30,6 @@
         <h1>Equipment built for your space.</h1>
         <p>Commercial-grade equipment for home gyms and training clubs.</p>
 
-        <!-- أزرار الفلتر: data-filter يخزن اسم الفئة ليقرأه JavaScript -->
         <div class="filter-bar">
           <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
           <button class="filter-btn" data-filter="cardio" aria-pressed="false">Cardio</button>
@@ -39,10 +38,10 @@
           <button class="filter-btn" data-filter="accessories" aria-pressed="false">Accessories</button>
         </div>
 
-        <!-- يعرض عدد المنتجات الظاهرة؛ aria-live ليقرأه قارئ الشاشة عند تغيّره -->
+
         <p id="result-count" class="result-count" aria-live="polite"></p>
 
-        <!-- كل بطاقة لها data-category لتطابق زر الفلتر -->
+
         <div class="product-grid">
 
           <article class="product-card" data-category="cardio">
@@ -115,7 +114,7 @@
       </div>
     </section>
 
-    <!-- دليل المساحة والحاسبة: JavaScript يقرأ القيم من id ويكتب النتيجة في id="space-result" -->
+
     <section id="space-guide">
       <div class="container">
         <h2>Space guide and estimate calculator</h2>
