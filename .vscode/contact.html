@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESET Training Club | Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">RESET</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="compare.html">Compare</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <div class="container">
+                <h1>Get in touch and request a quote</h1>
+                <p>Ask about equipment, space planning, or a full gym setup estimate.</p>
+
+                <div class="contact-layout">
+
+                    <!-- novalidate: نوقف تحقق المتصفح ليعرض JavaScript رسائلنا نحن -->
+                    <form id="contact-form" novalidate>
+                        <h2>Equipment inquiry</h2>
+
+                        <!-- كل حقل له label مرتبط بـ for = id الحقل (Accessibility) -->
+                        <label for="full-name">Full name</label>
+                        <input type="text" id="full-name" name="full-name" placeholder="e.g., Alex Carter">
+                        <p class="error" id="name-error"></p>
+
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email" placeholder="e.g., alex@example.com">
+                        <p class="error" id="email-error"></p>
+
+                        <!-- قائمة اختيار select -->
+                        <label for="category">Equipment category</label>
+                        <select id="category" name="category">
+                            <option value="">Select a category</option>
+                            <option value="cardio">Cardio</option>
+                            <option value="weights">Free Weights</option>
+                            <option value="strength">Strength</option>
+                            <option value="accessories">Accessories</option>
+                        </select>
+                        <p class="error" id="category-error"></p>
+
+                        <!-- أزرار راديو: نفس name تعني اختيارًا واحدًا فقط -->
+                        <p><strong>I am a:</strong></p>
+                        <div class="checkbox-row">
+                            <input type="radio" id="type-home" name="buyer-type" value="home" checked>
+                            <label for="type-home">Home gym buyer</label>
+                        </div>
+                        <div class="checkbox-row">
+                            <input type="radio" id="type-owner" name="buyer-type" value="owner">
+                            <label for="type-owner">Gym owner</label>
+                        </div>
+                        <div class="checkbox-row">
+                            <input type="radio" id="type-trainer" name="buyer-type" value="trainer">
+                            <label for="type-trainer">Personal trainer</label>
+                        </div>
+
+                        <!-- مربع اختيار -->
+                        <div class="checkbox-row">
+                            <input type="checkbox" id="full-setup" name="full-setup">
+                            <label for="full-setup">I want a quote for a full gym setup</label>
+                        </div>
+
+                        <label for="message">Message / space notes</label>
+                        <textarea id="message" name="message"
+                            placeholder="Tell us about your space, dimensions, or equipment requirements..."></textarea>
+                        <p class="error" id="message-error"></p>
+
+                        <button type="submit" class="btn btn-accent">Send inquiry</button>
+
+                        <!-- رسالة التأكيد: مخفية بالـ CSS حتى يظهرها JavaScript -->
+                        <p id="form-message"></p>
+                    </form>
+
+                    <!-- معلومات المتجر -->
+                    <div>
+                        <img src="images/showroom.jpeg" alt="RESET showroom with power racks, benches and a treadmill">
+                        <h2>RESET showroom and headquarters</h2>
+                        <ul>
+                            <li>148 Industrial Parkway, Suite B, Urban District</li>
+                            <li>Phone: +1 (555) 382-7200</li>
+                            <li>Mon to Sat: 08:00 to 19:00</li>
+                            <li>Email: info@resettrainingclub.com</li>
+                        </ul>
+                        <p>Delivery and on-site professional assembly available nationwide.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>RESET Training Club &copy; 2026. All rights reserved.</p>
+            <p>Phone: +1 (555) 382-7200 | info@resettrainingclub.com</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

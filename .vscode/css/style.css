@@ -1,0 +1,386 @@
+/* ==========================================================
+   RESET Training Club - style.css (نسخة مبسّطة)
+   ألوان مكتوبة مباشرة، Flexbox فقط للتخطيط، وmedia query واحد
+   ========================================================== */
+
+/* ---------- 1) تنسيق عام (Element Selectors) ---------- */
+
+/* يجعل العرض يشمل الـ padding والـ border (Box Model) */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  /* نلغي الهامش الافتراضي */
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #141211;
+  /* Negro Carbón */
+  background-color: #D6D0C8;
+  /* Marfil Cálido */
+}
+
+h1,
+h2,
+h3 {
+  font-family: Montserrat, Arial, sans-serif;
+  text-transform: uppercase;
+}
+
+img {
+  max-width: 100%;
+  /* الصورة لا تتجاوز عرض مكانها */
+}
+
+a {
+  color: #E8500A;
+  /* البرتقالي */
+}
+
+/* ---------- 2) حاوية المحتوى (Class Selector) ---------- */
+
+.container {
+  width: 90%;
+  /* عرض الحاوية */
+  max-width: 1100px;
+  /* لا تزيد عن هذا العرض */
+  margin: 0 auto;
+  /* auto يمين ويسار = توسيط */
+}
+
+section {
+  padding: 40px 0;
+}
+
+/* ---------- 3) الهيدر والقائمة ---------- */
+
+header {
+  background-color: #262423;
+  /* Grafito Profundo */
+  color: #D6D0C8;
+  padding: 15px 0;
+}
+
+/* Flexbox: الشعار والقائمة بجانب بعض في صف واحد */
+header .container {
+  display: flex;
+  justify-content: space-between;
+  /* الشعار يسار والقائمة يمين */
+  align-items: center;
+  /* توسيط عمودي */
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #D6D0C8;
+  text-decoration: none;
+}
+
+nav ul {
+  display: flex;
+  /* عناصر القائمة بجانب بعض */
+  gap: 20px;
+  /* مسافة بينها */
+  list-style: none;
+  /* نلغي النقاط */
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #D6D0C8;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #E8500A;
+}
+
+nav a.active {
+  /* الصفحة الحالية */
+  color: #E8500A;
+  font-weight: bold;
+}
+
+/* ---------- 4) الأزرار ---------- */
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #141211;
+  color: #D6D0C8;
+  border: 2px solid #141211;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #4F4944;
+  /* Gris Cemento عند مرور الماوس */
+}
+
+.btn-accent {
+  /* زر برتقالي */
+  background-color: #E8500A;
+  border-color: #E8500A;
+  color: white;
+}
+
+.btn-outline {
+  /* زر بحدود فقط */
+  background-color: transparent;
+  color: #141211;
+}
+
+/* إطار يظهر عند التنقل بلوحة المفاتيح (Accessibility) */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid #E8500A;
+}
+
+/* ---------- 5) الصفحة الرئيسية ---------- */
+
+/* البانر: النص والصورة بجانب بعض */
+.hero .container {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.hero .container>div,
+.hero img {
+  width: 50%;
+  /* كل واحد نصف العرض */
+}
+
+.hero .buttons {
+  margin-top: 20px;
+}
+
+/* ID Selector: يطابق id="categories" في index.html */
+#categories {
+  background-color: #A09990;
+  /* Arena Mineral */
+}
+
+/* الفئات الأربع: صف واحد، كل بطاقة تقريبًا ربع العرض */
+.category-grid {
+  display: flex;
+  gap: 15px;
+}
+
+.category-card {
+  width: 25%;
+  background-color: #D6D0C8;
+  border: 1px solid #756C64;
+  padding: 10px;
+  text-decoration: none;
+  color: #141211;
+}
+
+/* ---------- 6) صفحة المنتجات ---------- */
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  /* الأزرار تنزل لسطر جديد إن ضاق المكان */
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border: 1px solid #756C64;
+  border-radius: 20px;
+  background-color: transparent;
+  color: #141211;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.filter-btn:hover {
+  background-color: #A09990;
+}
+
+/* يضيفه JavaScript للزر المختار (يأتي بعد hover فيتغلب عليه) */
+.filter-btn.active {
+  background-color: #E8500A;
+  border-color: #E8500A;
+  color: white;
+}
+
+.result-count {
+  margin-bottom: 15px;
+}
+
+/* البطاقات: flex-wrap ينزّل البطاقة لسطر جديد عند امتلاء الصف */
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.product-card {
+  width: 31%;
+  /* ثلاث بطاقات في الصف */
+  background-color: #A09990;
+  border: 1px solid #756C64;
+}
+
+.product-card img {
+  width: 100%;
+}
+
+.product-info {
+  padding: 15px;
+}
+
+.price {
+  display: inline-block;
+  background-color: #E8500A;
+  color: white;
+  padding: 2px 10px;
+}
+
+/* يضيفه JavaScript لإخفاء البطاقة: display:none تخرجها من التخطيط
+   فتتحرك البقية لمكانها بدون فراغات */
+.hidden {
+  display: none;
+}
+
+/* ---------- 7) صفحة المقارنة (الجدول) ---------- */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  /* يدمج حدود الخلايا في خط واحد */
+}
+
+th,
+td {
+  padding: 10px;
+  border: 1px solid #756C64;
+  text-align: left;
+}
+
+th {
+  background-color: #262423;
+  color: #D6D0C8;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  /* تمرير أفقي للجدول على الشاشات الصغيرة */
+}
+
+.info-boxes {
+  display: flex;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.info-box {
+  width: 33%;
+  border: 1px solid #756C64;
+  padding: 15px;
+}
+
+/* ---------- 8) صفحة التواصل (النموذج) ---------- */
+
+.contact-layout {
+  display: flex;
+  gap: 30px;
+}
+
+.contact-layout form,
+.contact-layout>div {
+  width: 50%;
+}
+
+form {
+  padding: 20px;
+  border: 1px solid #756C64;
+  background-color: #A09990;
+}
+
+label {
+  display: block;
+  /* كل label في سطر لوحده */
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+}
+
+/* الراديو والـ checkbox لا نريدها بعرض كامل */
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+}
+
+.checkbox-row {
+  margin-top: 10px;
+}
+
+.checkbox-row label {
+  display: inline;
+  margin: 0;
+  font-weight: normal;
+}
+
+.error {
+  /* رسالة خطأ من JavaScript */
+  color: red;
+}
+
+/* ID Selector: رسالة التأكيد مخفية حتى يظهرها JavaScript */
+#form-message {
+  display: none;
+  padding: 10px;
+  background-color: #dff0d8;
+}
+
+/* ---------- 9) الفوتر ---------- */
+
+footer {
+  background-color: #262423;
+  color: #D6D0C8;
+  padding: 20px 0;
+}
+
+/* ---------- 10) الجوال (Media Query واحد) ----------
+ */
+@media (max-width: 700px) {
+
+  header .container,
+  nav ul,
+  .hero .container,
+  .category-grid,
+  .info-boxes,
+  .contact-layout {
+    flex-direction: column;
+  }
+
+  .hero .container>div,
+  .hero img,
+  .category-card,
+  .product-card,
+  .info-box,
+  .contact-layout form,
+  .contact-layout>div {
+    width: 100%;
+  }
+}

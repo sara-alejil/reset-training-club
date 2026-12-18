@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESET Training Club | Home</title>
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- الهيدر: نفس الكود في كل الصفحات، والصفحة الحالية تأخذ class="active" -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">RESET</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="compare.html">Compare</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- البانر: عنوان رئيسي + أزرار + صورة -->
+        <section class="hero">
+            <div class="container">
+                <div>
+                    <h1>Equipment built for your space.</h1>
+                    <p>High-performance training gear designed for discerning home gyms and commercial facilities.</p>
+                    <div class="buttons">
+                        <!-- رابط داخلي يقفز إلى قسم له id="categories" -->
+                        <a href="#categories" class="btn btn-accent">Browse categories</a>
+                        <a href="contact.html" class="btn btn-outline">Request quote</a>
+                    </div>
+                </div>
+                <img src="images/hero-banner.jpeg" alt="Adjustable bench and dumbbell rack in a bright concrete gym">
+            </div>
+        </section>
+
+        <!-- الفئات الأربع: id="categories" هو هدف الرابط الداخلي -->
+        <section id="categories">
+            <div class="container">
+                <h2>Categories</h2>
+                <div class="category-grid">
+                    <a href="products.html?category=Cardio" class="category-card">
+                        <img src="images/cardio.jpeg" alt="Black treadmill">
+                        <h3>Cardio</h3>
+                    </a>
+                    <a href="products.html?category=Free%20Weights" class="category-card">
+                        <img src="images/weights.jpeg" alt="Pair of black hex dumbbells">
+                        <h3>Free Weights</h3>
+                    </a>
+                    <a href="products.html?category=Strength" class="category-card">
+                        <img src="images/strength.jpeg" alt="Modular power rack">
+                        <h3>Strength Equipment</h3>
+                    </a>
+                    <a href="products.html?category=Accessories" class="category-card">
+                        <img src="images/accessories.jpeg" alt="Resistance bands, medicine ball and yoga mat">
+                        <h3>Accessories</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- مقدمة قصيرة عن المتجر (قائمة غير مرتبة ul) -->
+        <section>
+            <div class="container">
+                <h2>Why RESET</h2>
+                <ul>
+                    <li>Clear dimensions and maximum user weight on every product.</li>
+                    <li>Delivery and professional assembly available nationwide.</li>
+                    <li>Quotes for full home and commercial gym setups.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>RESET Training Club © 2026. All rights reserved.</p>
+            <p>Phone: +1 (555) 382-7200 | info@resettrainingclub.com</p>
+            <!-- رابط خارجي: target="_blank" يفتحه في تبويب جديد -->
+            <p>the owner email: <a href="mailto:Saraalejil2006@gmail.com" target="_blank"
+                    rel="noopener noreferrer">Saraalejil2006@gmail.com</a></p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>

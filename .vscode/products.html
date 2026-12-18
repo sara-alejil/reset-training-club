@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RESET Training Club | Products</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">RESET</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html" class="active">Products</a></li>
+          <li><a href="compare.html">Compare</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <h1>Equipment built for your space.</h1>
+        <p>Commercial-grade equipment for home gyms and training clubs.</p>
+
+        <!-- أزرار الفلتر: data-filter يخزن اسم الفئة ليقرأه JavaScript -->
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="cardio" aria-pressed="false">Cardio</button>
+          <button class="filter-btn" data-filter="weights" aria-pressed="false">Free Weights</button>
+          <button class="filter-btn" data-filter="strength" aria-pressed="false">Strength</button>
+          <button class="filter-btn" data-filter="accessories" aria-pressed="false">Accessories</button>
+        </div>
+
+        <!-- يعرض عدد المنتجات الظاهرة؛ aria-live ليقرأه قارئ الشاشة عند تغيّره -->
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+
+        <!-- كل بطاقة لها data-category لتطابق زر الفلتر -->
+        <div class="product-grid">
+
+          <article class="product-card" data-category="cardio">
+            <img src="images/treadmill.jpeg" alt="Black RESET Apex treadmill">
+            <div class="product-info">
+              <h3>RESET Apex Treadmill</h3>
+              <p class="price">$2,450</p>
+              <p>Dimensions: 198 x 86 x 145 cm</p>
+              <p>Max user weight: 160 kg</p>
+              <a href="contact.html" class="btn">Inquire</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="strength">
+            <img src="images/bench.jpeg" alt="Black adjustable weight bench">
+            <div class="product-info">
+              <h3>RESET Adjustable Bench</h3>
+              <p class="price">$420</p>
+              <p>Dimensions: 135 x 45 x 44 cm</p>
+              <p>Max user weight: 350 kg</p>
+              <a href="contact.html" class="btn">Inquire</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="weights">
+            <img src="images/dumbbells.jpeg" alt="Three-tier rack of black hex dumbbells">
+            <div class="product-info">
+              <h3>RESET Hex Dumbbell Set</h3>
+              <p class="price">$680</p>
+              <p>Set: 5 kg to 25 kg (pairs)</p>
+              <p>Dimensions: 110 x 50 x 75 cm</p>
+              <a href="contact.html" class="btn">Inquire</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="strength">
+            <img src="images/power-rack.jpeg" alt="Modular power rack with pull-up bar">
+            <div class="product-info">
+              <h3>RESET Modular Power Rack</h3>
+              <p class="price">$1,290</p>
+              <p>Dimensions: 140 x 125 x 235 cm</p>
+              <p>Max user weight: 450 kg</p>
+              <a href="contact.html" class="btn">Inquire</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cardio">
+            <img src="images/rower.jpeg" alt="Commercial rowing machine">
+            <div class="product-info">
+              <h3>RESET Commercial Rower</h3>
+              <p class="price">$890</p>
+              <p>Dimensions: 244 x 61 x 105 cm</p>
+              <p>Max user weight: 220 kg</p>
+              <a href="contact.html" class="btn">Inquire</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="accessories">
+            <img src="images/bands.jpeg" alt="Set of resistance bands and a yoga mat">
+            <div class="product-info">
+              <h3>RESET Training Accessories Kit</h3>
+              <p class="price">$95</p>
+              <p>Dimensions: 60 x 20 x 20 cm</p>
+              <p>Includes bands, mat and ball</p>
+              <a href="contact.html" class="btn">Inquire</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- دليل المساحة والحاسبة: JavaScript يقرأ القيم من id ويكتب النتيجة في id="space-result" -->
+    <section id="space-guide">
+      <div class="container">
+        <h2>Space guide and estimate calculator</h2>
+        <p>Enter your room size to see how much floor area you have.</p>
+        <form id="space-form">
+          <label for="room-length">Room length (m)</label>
+          <input type="text" id="room-length" name="room-length" placeholder="e.g., 5">
+
+          <label for="room-width">Room width (m)</label>
+          <input type="text" id="room-width" name="room-width" placeholder="e.g., 4">
+
+          <p><button type="button" id="calc-btn" class="btn">Calculate area</button></p>
+          <p id="space-result"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>RESET Training Club © 2026. All rights reserved.</p>
+      <p>Phone: +1 (555) 382-7200 | info@resettrainingclub.com</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+
+</body>
+
+</html>
